@@ -67,7 +67,7 @@ enum HTTPMethod: String {
 
 // MARK: - Request Models
 struct LocalSignUpRequest: Codable {
-    let provider: String = "local"
+    var provider: String = "local"
     let name: String
     let email: String
     let password: String
